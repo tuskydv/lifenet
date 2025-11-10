@@ -1,7 +1,7 @@
 
   # LifeNet Web App Design
 
-  This is a code bundle for LifeNet Web App Design. The original project is available at https://www.figma.com/design/Be7oDq5WmsMoihCkF3dDRa/LifeNet-Web-App-Design.
+  This is a code bundle for LifeNet Web App Design. The original project is available at https://stream-great-95813333.figma.site
 
   ## Running the code
 
